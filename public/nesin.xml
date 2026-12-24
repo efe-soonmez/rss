@@ -1,0 +1,563 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Nesin Köyleri – e-Kütüphane</title>
+    <link>https://nesinkoyleri.org/e-kutuphane/</link>
+    <description>Nesin Köyleri e-Kütüphanesine eklenen ders notları ve kitaplar (resmî olmayan feed)</description>
+    <language>tr</language>
+    <lastBuildDate>Thu, 24 Dec 2026 21:01:20 GMT</lastBuildDate>
+    <atom:link href="https://efe-soonmez.github.io/rss/nesin.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Geometry of Shapes: An Introduction to Algebraic Surfaces</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2026/11/ozgurince.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2026/11/ozgurince.pdf</guid>
+      <category>Geometri</category>
+      <description>Özgür İnce, The Geometry of Shapes: An Introduction to Algebraic Surfaces (2026 Summer School)</description>
+      <pubDate>Wed, 25 Nov 2026 08:09:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>Aksiyomatik Kümeler Kuramı I (Sayıların İnşası)</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2026/10/000_sayilar_2.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2026/10/000_sayilar_2.pdf</guid>
+      <category>Matematiğin Temelleri</category>
+      <description>Ali Nesin, Temel Matematik: Aksiyomatik Kümeler Kuramı Aksiyomatik Kümeler Kuramı I (Sayıların İnşası) (son güncellenme tarihi: 29 Ekim 2026) Aksiyomatik Kümeler Kuramı II (Ordinaller, Kardinaller ve Seçim Aksiyomu)</description>
+      <pubDate>Thu, 29 Oct 2026 06:18:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>Classical groups</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2025/08/Sirince-Classical.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2025/08/Sirince-Classical.pdf</guid>
+      <category>Cebir</category>
+      <description>Adrien Deloro, Classical groups (2025 Yaz)</description>
+      <pubDate>Sat, 09 Aug 2025 08:53:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>Galton–Watson Trees with First Ancestor Interaction</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2025/01/dunlop-mardin.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2025/01/dunlop-mardin.pdf</guid>
+      <category>Fizik</category>
+      <description>François Dunlop, Arif Mardin, Galton–Watson Trees with First Ancestor Interaction</description>
+      <pubDate>Thu, 16 Jan 2025 04:53:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>Totally geodesic submanifolds and curvature</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2024/09/alberto-2024.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2024/09/alberto-2024.pdf</guid>
+      <category>Geometri</category>
+      <description>Alberto Rodríguez Vázquez, Totally geodesic submanifolds and curvature</description>
+      <pubDate>Mon, 23 Sep 2024 07:41:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ultraçarpım</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2024/02/ultraproduct.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2024/02/ultraproduct.pdf</guid>
+      <category>Matematiğin Temelleri</category>
+      <description>Ali Nesin, Ultraçarpım</description>
+      <pubDate>Sun, 11 Feb 2024 06:21:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>Introduction to mirror of submanifolds</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2024/02/Kotaro-Kawai-Introduction-to-mirror-of-submanifolds-lecture-notes.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2024/02/Kotaro-Kawai-Introduction-to-mirror-of-submanifolds-lecture-notes.pdf</guid>
+      <category>Geometri</category>
+      <description>Kotaro Kawai, Introduction to mirror of submanifolds</description>
+      <pubDate>Sun, 11 Feb 2024 06:16:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>Fonksiyonel Analizin Kısa Tarihi</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2023/09/alpay-2.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2023/09/alpay-2.pdf</guid>
+      <category>Analiz</category>
+      <description>Şafak Alpay, Fonksiyonel Analizin Kısa Tarihi (2023 Yazokulu)</description>
+      <pubDate>Tue, 05 Sep 2023 16:43:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>SageMath ile Matematik</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2023/06/sagemath_kitap_20230510.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2023/06/sagemath_kitap_20230510.pdf</guid>
+      <category>Bilgisayar Bilimleri</category>
+      <description>Sinan Kapçak, SageMath ile Matematik</description>
+      <pubDate>Thu, 15 Jun 2023 11:53:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>Complex representations of finite groups</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2023/02/deloro_2023_kis.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2023/02/deloro_2023_kis.pdf</guid>
+      <category>Cebir</category>
+      <description>Adrien Deloro, Complex representations of finite groups (2023 Kış)</description>
+      <pubDate>Mon, 06 Feb 2023 09:36:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bertrand Postülası ve Asalların Dağılımı</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2023/01/220_asallar_dagilim_haydar_baris_13.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2023/01/220_asallar_dagilim_haydar_baris_13.pdf</guid>
+      <category>Sayılar Kuramı</category>
+      <description>Haydar Göral, Barış Paksoy, Bertrand Postülası ve Asalların Dağılımı. (MD yazısı)</description>
+      <pubDate>Thu, 26 Jan 2023 12:59:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>Temel Analiz 1</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2023/01/analiz_1.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2023/01/analiz_1.pdf</guid>
+      <category>Analiz</category>
+      <description>Ali Nesin, Temel Analiz 1, Temel Analiz 2.</description>
+      <pubDate>Tue, 24 Jan 2023 11:26:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Temel Analiz 2</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2023/01/analiz_2.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2023/01/analiz_2.pdf</guid>
+      <category>Analiz</category>
+      <description>Ali Nesin, Temel Analiz 1, Temel Analiz 2.</description>
+      <pubDate>Tue, 24 Jan 2023 11:26:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>Variation formulae for submanifolds in Kähler and G2 geometry</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2023/01/pacini_2023.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2023/01/pacini_2023.pdf</guid>
+      <category>Geometri</category>
+      <description>Tommaso Pacini, Variation formulae for submanifolds in Kähler and G2 geometry</description>
+      <pubDate>Wed, 18 Jan 2023 06:16:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kompleks Analiz II</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2022/11/kompleks-iki.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2022/11/kompleks-iki.pdf</guid>
+      <category>Analiz</category>
+      <description>Mehmet Sait Eroğlu’nun Kompleks Analiz II kitabı.</description>
+      <pubDate>Thu, 03 Nov 2022 20:41:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kompleks Analiz I</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2022/11/kompleks-bir.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2022/11/kompleks-bir.pdf</guid>
+      <category>Analiz</category>
+      <description>Mehmet Sait Eroğlu, Kompleks Analiz I kitabı.</description>
+      <pubDate>Thu, 03 Nov 2022 20:41:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>Determinant</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2022/09/determinant_teorisi.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2022/09/determinant_teorisi.pdf</guid>
+      <category>Cebir</category>
+      <description>Ali Nesin, Determinant (2022 Yazokulu)</description>
+      <pubDate>Sat, 24 Sep 2022 11:35:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>Category Theory</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2022/08/CT_notes_last-version_2022.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2022/08/CT_notes_last-version_2022.pdf</guid>
+      <category>Cebir</category>
+      <description>Matteo Paganin, Category Theory (2022 Summer School)</description>
+      <pubDate>Mon, 22 Aug 2022 07:18:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>Affine and Projective Geometry</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2022/08/Sirince-Geometry.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2022/08/Sirince-Geometry.pdf</guid>
+      <category>Geometri</category>
+      <description>Adrien Deloro, Affine and Projective Geometry (2022 Summer School)</description>
+      <pubDate>Tue, 16 Aug 2022 07:19:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>Quaternions</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2021/08/Quaternions.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2021/08/Quaternions.pdf</guid>
+      <category>Cebir</category>
+      <description>Adrien Deloro, Quaternions (2021 Summer School)</description>
+      <pubDate>Thu, 05 Aug 2021 13:19:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Matrix Exponential</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2021/07/Exponential.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2021/07/Exponential.pdf</guid>
+      <category>Cebir</category>
+      <description>Adrien Deloro, The Matrix Exponential (2021 Summer School)</description>
+      <pubDate>Fri, 30 Jul 2021 09:21:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>Projective Geometry</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2020/09/pg_notes_village.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2020/09/pg_notes_village.pdf</guid>
+      <category>Geometri</category>
+      <description>Michel Lavrauw, Projective Geometry notes.</description>
+      <pubDate>Fri, 11 Sep 2020 07:26:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>Aksiyomatik Kümeler Kuramı II (Ordinaller, Kardinaller ve Seçim Aksiyomu)</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2020/08/001_aksiyomatik_kumeler.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2020/08/001_aksiyomatik_kumeler.pdf</guid>
+      <category>Matematiğin Temelleri</category>
+      <description>Ali Nesin, Temel Matematik: Aksiyomatik Kümeler Kuramı Aksiyomatik Kümeler Kuramı I (Sayıların İnşası) (son güncellenme tarihi: 29 Ekim 2026) Aksiyomatik Kümeler Kuramı II (Ordinaller, Kardinaller ve Seçim Aksiyomu)</description>
+      <pubDate>Sun, 30 Aug 2020 07:54:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kim Korkar Matematikten – Yıldırım Gibi Çarpmak</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_yildirim.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_yildirim.pdf</guid>
+      <category>Kim Korkar Matematikten</category>
+      <description>Yıldırım Gibi Çarpmak · Aritmetik-Sayılar Kuramı · Kim Korkar Matematikten</description>
+      <pubDate>Tue, 28 May 2019 23:18:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kim Korkar Matematikten – Sözde Bilime Katkı</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_sozde.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_sozde.pdf</guid>
+      <category>Kim Korkar Matematikten</category>
+      <description>Sözde Bilime Katkı · Eğitim · Kim Korkar Matematikten</description>
+      <pubDate>Tue, 28 May 2019 23:18:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kim Korkar Matematikten – Sekiz Problem</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_sekiz.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_sekiz.pdf</guid>
+      <category>Kim Korkar Matematikten</category>
+      <description>Sekiz Problem · Zeka Soruları · Kim Korkar Matematikten</description>
+      <pubDate>Tue, 28 May 2019 23:18:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kim Korkar Matematikten – Pi’nin Öyküsü</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_pi.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_pi.pdf</guid>
+      <category>Kim Korkar Matematikten</category>
+      <description>Pi’nin Öyküsü · Tarih · Kim Korkar Matematikten</description>
+      <pubDate>Tue, 28 May 2019 23:18:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kim Korkar Matematikten – Kaynakça</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_kaynakca.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_kaynakca.pdf</guid>
+      <category>Kim Korkar Matematikten</category>
+      <description>Kaynakça · Kaynakça · Kim Korkar Matematikten</description>
+      <pubDate>Tue, 28 May 2019 23:18:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kim Korkar Matematikten – Bilim adamları Kılavuzu</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_bilimadamlari.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_bilimadamlari.pdf</guid>
+      <category>Kim Korkar Matematikten</category>
+      <description>Bilim adamları Kılavuzu · Eğitim · Kim Korkar Matematikten</description>
+      <pubDate>Tue, 28 May 2019 23:18:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kim Korkar Matematikten – Aritmetik Diziler ve Ötesi</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_aritmetik.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_aritmetik.pdf</guid>
+      <category>Kim Korkar Matematikten</category>
+      <description>Aritmetik Diziler ve Ötesi · Aritmetik-Sayılar Kuramı · Kim Korkar Matematikten</description>
+      <pubDate>Tue, 28 May 2019 23:18:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kim Korkar Matematikten – Algoritma</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_algoritma.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_algoritma.pdf</guid>
+      <category>Kim Korkar Matematikten</category>
+      <description>Algoritma · Mantık-Felsefe-Kümeler Kuramı · Kim Korkar Matematikten</description>
+      <pubDate>Tue, 28 May 2019 23:18:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kim Korkar Matematikten – Leonardo Fibonacci</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_leonardo.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_leonardo.pdf</guid>
+      <category>Kim Korkar Matematikten</category>
+      <description>Leonardo Fibonacci · Tarih · Kim Korkar Matematikten</description>
+      <pubDate>Tue, 28 May 2019 23:15:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kim Korkar Matematikten – Matematik Eğlendirir</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_mateglendirir2.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_mateglendirir2.pdf</guid>
+      <category>Kim Korkar Matematikten</category>
+      <description>Matematik Eğlendirir · Oyunlar Kuramı · Kim Korkar Matematikten</description>
+      <pubDate>Tue, 28 May 2019 23:15:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kim Korkar Matematikten – Bilim Zincirinde Bir Halka: Ortaçağ Arapları</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_bilim.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_bilim.pdf</guid>
+      <category>Kim Korkar Matematikten</category>
+      <description>Bilim Zincirinde Bir Halka: Ortaçağ Arapları · Tarih · Kim Korkar Matematikten</description>
+      <pubDate>Tue, 28 May 2019 23:14:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kim Korkar Matematikten – Matematik Nasıl Matematik Oldu</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_matematik.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_matematik.pdf</guid>
+      <category>Kim Korkar Matematikten</category>
+      <description>Matematik Nasıl Matematik Oldu · Tarih · Kim Korkar Matematikten</description>
+      <pubDate>Tue, 28 May 2019 23:14:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kim Korkar Matematikten – Kim Korkar Matematikten</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_kimkorkar.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kimkorkar_kimkorkar.pdf</guid>
+      <category>Kim Korkar Matematikten</category>
+      <description>Kim Korkar Matematikten · Geometri · Kim Korkar Matematikten</description>
+      <pubDate>Tue, 28 May 2019 23:12:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>Müstakbel Matematikçiye Öğütler</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/ogutler.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/ogutler.pdf</guid>
+      <category>Değişik</category>
+      <description>Ali Nesin`in “Müstakbel Matematikçiye Öğütler” yazısı.</description>
+      <pubDate>Tue, 28 May 2019 22:57:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sezgisel Kümeler Kuramı</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/skk.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/skk.pdf</guid>
+      <category>Matematiğin Temelleri</category>
+      <description>Ali Nesin`in Sezgisel Kümeler Kuramı kitabı.</description>
+      <pubDate>Tue, 28 May 2019 22:54:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>Set Theory</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/SetTheoryLectureNotes.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/SetTheoryLectureNotes.pdf</guid>
+      <category>Matematiğin Temelleri</category>
+      <description>Ali Nesin, lecture notes on Set Theory. (2002, very incomplete)</description>
+      <pubDate>Tue, 28 May 2019 22:53:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>Modal Logic</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/ModalLogicLectureNotes.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/ModalLogicLectureNotes.pdf</guid>
+      <category>Matematiğin Temelleri</category>
+      <description>Can Başkent, Modal Logic lecture notes.</description>
+      <pubDate>Tue, 28 May 2019 22:32:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sayma</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/sayma.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/sayma.pdf</guid>
+      <category>Sonlu Matematik</category>
+      <description>Ali Nesin`in Sayma kitabı.</description>
+      <pubDate>Tue, 28 May 2019 22:30:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>Aynı Renk Top Beklentisi</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/700_top_cekme.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/700_top_cekme.pdf</guid>
+      <category>Popüler Matematik</category>
+      <description>Ali Nesin, Aynı Renk Top Beklentisi yazısı.</description>
+      <pubDate>Tue, 28 May 2019 22:26:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>Borovik’s Lectures – Lecture 7: Integers, polynomials and p-adic numbers</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_7.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_7.pdf</guid>
+      <category>Borovik’s Lectures</category>
+      <description>Lecture 7: Integers, polynomials and p-adic numbers</description>
+      <pubDate>Tue, 28 May 2019 22:24:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>Borovik’s Lectures – Lecture 6: Mathematics, Brain, Society, Education etc.</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_6.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_6.pdf</guid>
+      <category>Borovik’s Lectures</category>
+      <description>Lecture 6: Mathematics, Brain, Society, Education etc.</description>
+      <pubDate>Tue, 28 May 2019 22:24:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>Borovik’s Lectures – Lecture 5: Navigation on Riemann Sphere</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_5.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_5.pdf</guid>
+      <category>Borovik’s Lectures</category>
+      <description>Lecture 5: Navigation on Riemann Sphere</description>
+      <pubDate>Tue, 28 May 2019 22:24:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>Borovik’s Lectures – Lecture 4: Palindromic Decimals and Polynomials</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_4.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_4.pdf</guid>
+      <category>Borovik’s Lectures</category>
+      <description>Lecture 4: Palindromic Decimals and Polynomials</description>
+      <pubDate>Tue, 28 May 2019 22:23:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>Borovik’s Lectures – Lecture 3: Addition (continued)</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_3.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_3.pdf</guid>
+      <category>Borovik’s Lectures</category>
+      <description>Lecture 3: Addition (continued)</description>
+      <pubDate>Tue, 28 May 2019 22:22:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>Borovik’s Lectures – Lecture 2: Natural Numbers and Addition</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_2.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_2.pdf</guid>
+      <category>Borovik’s Lectures</category>
+      <description>Lecture 2: Natural Numbers and Addition</description>
+      <pubDate>Tue, 28 May 2019 22:22:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>Borovik’s Lectures – Lecture 1: Named Numbers and Kolmogorov’s “5/3” Law</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_1b.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/borovik_1b.pdf</guid>
+      <category>Borovik’s Lectures</category>
+      <description>Lecture 1: Named Numbers and Kolmogorov’s “5/3” Law</description>
+      <pubDate>Tue, 28 May 2019 22:22:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kümeler Kuramı 1</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kumeler_kurami_1.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kumeler_kurami_1.pdf</guid>
+      <category>Lise</category>
+      <description>Ali Nesin`in fen liseleri için hazırladığı matematik kitapları: 1. Kümeler Kuramı 1 2. Doğal Sayılar Yapısı 3. Tamsayılar Yapısı</description>
+      <pubDate>Tue, 28 May 2019 22:13:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tamsayılar Yapısı</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/kitap_3.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/kitap_3.pdf</guid>
+      <category>Lise</category>
+      <description>Ali Nesin`in fen liseleri için hazırladığı matematik kitapları: 1. Kümeler Kuramı 1 2. Doğal Sayılar Yapısı 3. Tamsayılar Yapısı</description>
+      <pubDate>Tue, 28 May 2019 22:13:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>Doğal Sayılar Yapısı</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/fen_lisesi_2.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/fen_lisesi_2.pdf</guid>
+      <category>Lise</category>
+      <description>Ali Nesin`in fen liseleri için hazırladığı matematik kitapları: 1. Kümeler Kuramı 1 2. Doğal Sayılar Yapısı 3. Tamsayılar Yapısı</description>
+      <pubDate>Tue, 28 May 2019 22:12:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>Special Relativity and Kepler`s First Law</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/keplereinst.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/keplereinst.pdf</guid>
+      <category>Fizik</category>
+      <description>Tonguç Rador, Special Relativity and Kepler`s First Law, lecture notes from 2010 TMD Undergraduate and Graduate Summer School.</description>
+      <pubDate>Tue, 28 May 2019 22:11:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>Temel Grup Teorisi I</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/cebir.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/cebir.pdf</guid>
+      <category>Cebir</category>
+      <description>Ali Nesin, Temel Grup Teorisi I (Son güncelleme tarihi: 24 Ekim 2015)</description>
+      <pubDate>Tue, 28 May 2019 22:08:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>Basic Algebra</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/AlgebraLectureNotes.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/AlgebraLectureNotes.pdf</guid>
+      <category>Cebir</category>
+      <description>Ali Nesin, lecture notes on Basic Algebra. (2002, very incomplete)</description>
+      <pubDate>Tue, 28 May 2019 22:05:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>Üst Üçgensel Matrisler</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/ust_ucgensel_matrisler.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/ust_ucgensel_matrisler.pdf</guid>
+      <category>Cebir</category>
+      <description>Ali Nesin, Üst Üçgensel Matrisler yazısı. (2010)</description>
+      <pubDate>Tue, 28 May 2019 22:04:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>Özdeşleşme ve Direkt Limit</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/direkt_limit.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/direkt_limit.pdf</guid>
+      <category>Cebir</category>
+      <description>Ali Nesin, Özdeşleşme ve Direkt Limit yazısı. (2009)</description>
+      <pubDate>Tue, 28 May 2019 22:04:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>TÜİB (PID) üzerine modüller</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/moduller.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/moduller.pdf</guid>
+      <category>Cebir</category>
+      <description>Ali Nesin, TÜİB (PID) üzerine modüller yazısı. (2009)</description>
+      <pubDate>Tue, 28 May 2019 22:02:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tensör Çarpımı</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/300_tensor.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/300_tensor.pdf</guid>
+      <category>Cebir</category>
+      <description>Ali Nesin, Tensör Çarpımı yazısı. (2009)</description>
+      <pubDate>Tue, 28 May 2019 22:00:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>Borel Sets, Well-Orderings of R, and the Continuum Hypothesis</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/thomas.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/thomas.pdf</guid>
+      <category>Analiz</category>
+      <description>Simon Thomas, lecture notes on Borel Sets, Well-Orderings of R, and the Continuum Hypothesis (2008 Summer)</description>
+      <pubDate>Sun, 26 May 2019 15:37:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>Analiz IV</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/mertcaglar-Analiz_IV.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/mertcaglar-Analiz_IV.pdf</guid>
+      <category>Analiz</category>
+      <description>Mert Çağlar, İstanbul Kültür Üniversitesi Matematik-Bilgisayar Bölümü’nde verdiği Analiz III ve Analiz IV ders notları.</description>
+      <pubDate>Sun, 26 May 2019 15:37:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>Analiz III</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/mertcaglar-Analiz_III.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/mertcaglar-Analiz_III.pdf</guid>
+      <category>Analiz</category>
+      <description>Mert Çağlar, İstanbul Kültür Üniversitesi Matematik-Bilgisayar Bölümü’nde verdiği Analiz III ve Analiz IV ders notları.</description>
+      <pubDate>Sun, 26 May 2019 15:37:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hahn-Banach Teoremi notları</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/Kategory1.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/Kategory1.pdf</guid>
+      <category>Analiz</category>
+      <description>Şafak Alpay, Hahn-Banach Teoremi notları (2008 Yaz)</description>
+      <pubDate>Sun, 26 May 2019 15:36:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>Non-Standard Analysis</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/david-pierce-nonstandard-analysis-2014.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/david-pierce-nonstandard-analysis-2014.pdf</guid>
+      <category>Analiz</category>
+      <description>David Pierce, Non-Standard Analysis lecture notes.</description>
+      <pubDate>Sun, 26 May 2019 15:36:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>Real Analysis</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/aliulger-RealAnalysis_AU_.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/aliulger-RealAnalysis_AU_.pdf</guid>
+      <category>Analiz</category>
+      <description>Ali Ülger, lecture notes on Real Analysis, written down by Merve Kovan.</description>
+      <pubDate>Sun, 26 May 2019 15:36:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>Analysis</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/alinesin-AnalysisLectureNote.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/alinesin-AnalysisLectureNote.pdf</guid>
+      <category>Analiz</category>
+      <description>Ali Nesin, Analysis lecture notes. (2002)</description>
+      <pubDate>Sun, 26 May 2019 15:36:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>Analiz IV (Topoloji)</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/alinesin-analiz_4.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/alinesin-analiz_4.pdf</guid>
+      <category>Analiz</category>
+      <description>Ali Nesin, Analiz IV (Topoloji) kitabı. (Son güncelleme tarihi: 4 Haziran 2014)</description>
+      <pubDate>Sun, 26 May 2019 15:35:58 GMT</pubDate>
+    </item>
+    <item>
+      <title>Analiz II</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/alinesin-analiz_2.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/alinesin-analiz_2.pdf</guid>
+      <category>Analiz</category>
+      <description>Ali Nesin, Analiz II kitabı.</description>
+      <pubDate>Sun, 26 May 2019 15:35:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>Analiz I</title>
+      <link>https://nesinkoyleri.org/wp-content/uploads/2019/05/alinesin-analiz_1.pdf</link>
+      <guid isPermaLink="false">https://nesinkoyleri.org/wp-content/uploads/2019/05/alinesin-analiz_1.pdf</guid>
+      <category>Analiz</category>
+      <description>Ali Nesin, Analiz I kitabı. (Son güncelleme tarihi: 7 Mart 2015)</description>
+      <pubDate>Sun, 26 May 2019 15:34:25 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
