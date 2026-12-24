@@ -1,0 +1,41 @@
+name: RSS feeds
+on:
+  schedule:
+    - cron: "17 7 * * *"   # her gün 10:17 (Türkiye)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["feeds/**", "build.py", ".github/workflows/feeds.yml"]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: rss
+jobs:
+  feeds:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v7
+      - name: Feedleri üret
+        id: build
+        continue-on-error: true
+        run: python3 build.py "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public
+          git diff --cached --quiet || git commit -m "Feedler güncellendi"
+          git pull --rebase
+          git push
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+      - uses: actions/deploy-pages@v5
+      - name: Hata varsa bildir
+        if: steps.build.outcome == 'failure'
+        run: |
+          echo "Bazı feedler güncellenemedi; 'Feedleri üret' adımına bak."
+          exit 1
